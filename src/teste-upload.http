@@ -1,0 +1,10 @@
+### Enviar Planilha de Funcionários
+POST http://localhost:8080/api/funcionarios/upload
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="file"; filename="taxas.csv"
+Content-Type: text/csv
+
+< C:\Projetos\gestao-lemi\arquivos_upload\taxas-novembro.csv
+--WebAppBoundary--
